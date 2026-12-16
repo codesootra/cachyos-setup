@@ -65,6 +65,6 @@ This is a community walkthrough for the CachyOS Desktop edition. The examples we
 ## License
 
 - **Guides and code.** The [MIT License](LICENSE) covers my original writing, commands and configuration examples in this README and `guide/`.
-- **Screenshots.** [Creative Commons Attribution 4.0](assets/LICENSE) covers my original contributions to the screenshots in `assets/`. When sharing them, credit [SiddharthPant](https://github.com/SiddharthPant/cachyos-setup), link to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and note any changes.
+- **Screenshots.** [Creative Commons Attribution 4.0](assets/LICENSE) covers my original contributions to the screenshots in `assets/`. When sharing them, credit [SiddharthPant](https://github.com/codesootra/cachyos-setup), link to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and note any changes.
 
 Third-party content visible in the screenshots, including wallpaper, icons and album art, remains subject to its own terms. These licenses apply only to this repository.
