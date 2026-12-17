@@ -1,5 +1,7 @@
 # CachyOS with Hyprland and Quickshell
 
+[Watch on CodeSootra · Why I Finally Left Windows for Linux](https://youtu.be/JOscV9xtyUo)
+
 I start with **No Desktop** in the CachyOS installer, boot to a text console, then build a Wayland desktop a piece at a time. Limine gives me a way to boot Btrfs snapshots after an update. A text greeter starts Hyprland through uwsm, and Quickshell provides the bar, launcher and notifications.
 
 ![My CachyOS desktop running Hyprland with the Quickshell bar and app launcher open](assets/desktop.jpg)
@@ -26,7 +28,9 @@ Keep the guide open on a second device until you can launch Firefox in [your fir
 
 ## My Quickshell widgets
 
-I built these widgets into my [Quickshell bar](guide/03-quickshell.md). Click the coffee cup to keep the screen awake or the mouse battery indicator to change DPI and polling rate.
+I built these widgets into my [Quickshell bar](guide/03-quickshell.md). Watch the [audio controls at 10:11](https://youtu.be/JOscV9xtyUo?t=611), the [keep-awake coffee cup at 10:35](https://youtu.be/JOscV9xtyUo?t=635) or the [mouse controls at 11:00](https://youtu.be/JOscV9xtyUo?t=660).
+
+Looking for the 91% from the start of the video? [This code in `Bar.qml`](https://github.com/SiddharthPant/dotfiles/blob/2d756be518a4975ff759845aa07c8d8e4cc5ce15/tools/quickshell/linux/Bar.qml#L431-L442) displays the battery level. [The click handler just below it](https://github.com/SiddharthPant/dotfiles/blob/2d756be518a4975ff759845aa07c8d8e4cc5ce15/tools/quickshell/linux/Bar.qml#L445-L451) opens the DPI and polling rate controls.
 
 <table>
 <tr>
